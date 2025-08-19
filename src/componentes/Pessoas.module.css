@@ -1,6 +1,7 @@
 .pessoaContainer{
     background-color: #333;
     border: 1px solid #111;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .pessoaContent{
@@ -8,4 +9,8 @@
     background-color: #333;
     margin: 0;
 
+}
+
+h3{
+   color: white;
 }
